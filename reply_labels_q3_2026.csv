@@ -1,0 +1,841 @@
+reply_id,account_id,label,confidence,reason
+RPL-0001,ACC-11013,not now,0.95,Defers this quarter because free plan works for now
+RPL-0002,ACC-11070,not interested,0.99,Explicitly declines interest with no further engagement
+RPL-0003,ACC-10119,not now,0.95,Defers this quarter because free plan works for now
+RPL-0004,ACC-10573,wrong person,0.97,"Procurement decides for more than 131 users, not sender"
+RPL-0005,ACC-10593,wrong person,0.97,"Procurement decides for more than 39 users, not sender"
+RPL-0006,ACC-10538,out of office,0.98,Automated absence notice promising reply when back
+RPL-0007,ACC-10657,not interested,0.95,"Already consolidating on Microsoft Loop, no follow-up needed"
+RPL-0008,ACC-10291,not interested,0.99,Requests removal from mailing list
+RPL-0009,ACC-11108,not now,0.94,Possible later interest but not priority right now
+RPL-0010,ACC-11074,not interested,0.99,Explicitly declines interest with no further engagement
+RPL-0011,ACC-10736,curious,0.9,Asks exploratory sync question with Jira and Slack
+RPL-0012,ACC-10954,wrong person,0.97,"IT lead handles software purchases, not this person"
+RPL-0013,ACC-10150,not now,0.94,Possible later interest but not priority right now
+RPL-0014,ACC-11153,not interested,0.95,"Already consolidating on Microsoft Loop, no follow-up needed"
+RPL-0015,ACC-10123,curious,0.9,Asks exploratory question about teamspace permissions workings
+RPL-0016,ACC-10122,not interested,0.97,"Already signed with Confluence company-wide, all set"
+RPL-0017,ACC-10947,curious,0.92,"Trialling tools for 41-person team, asking comparative wiki question"
+RPL-0018,ACC-10818,not interested,0.99,Explicitly declines interest with no further engagement
+RPL-0019,ACC-10887,not now,0.92,Likes product but happy on free plan momentarily
+RPL-0020,ACC-10373,not now,0.93,"Requests revisit after planning cycle, deferring decision"
+RPL-0021,ACC-10853,not now,0.95,"Budgets frozen until next year, asks to check back in Q1"
+RPL-0022,ACC-10312,wrong person,0.95,Forwarding to head of engineering who owns tooling decisions
+RPL-0023,ACC-10375,out of office,0.95,On leave until the 2nd and will respond then
+RPL-0024,ACC-11184,ready to talk,0.98,Asks Enterprise cost for 49 users and requests a contract
+RPL-0025,ACC-10144,out of office,0.95,"Out of office with limited email access, will reply later"
+RPL-0026,ACC-10027,curious,0.9,Compares Notion to Confluence and says looking at both options
+RPL-0027,ACC-11046,curious,0.85,Asks how to import Confluence spaces without losing page history
+RPL-0028,ACC-10899,not interested,0.95,"Already consolidating on Microsoft Loop, says no need to follow up"
+RPL-0029,ACC-10350,wrong person,0.95,Not the right person; IT lead handles software purchases
+RPL-0030,ACC-10324,not now,0.95,"Budgets frozen until next year, asks to check back in Q1"
+RPL-0031,ACC-10370,curious,0.9,Asks if Notion syncs with Jira and Slack to decide
+RPL-0032,ACC-11009,not now,0.9,Might look later but says not a priority right now
+RPL-0033,ACC-10752,not interested,0.75,"School-domain student pricing question after graduation, treated as student discount request"
+RPL-0034,ACC-10010,out of office,0.95,"Out of office with limited email access, will reply later"
+RPL-0035,ACC-10443,curious,0.85,Asks how permissions work across teamspaces for security review
+RPL-0036,ACC-10542,curious,0.9,Compares Notion to Confluence and says looking at both options
+RPL-0037,ACC-10238,ready to talk,0.85,Asks volume discount above 108 seats while comparing quotes
+RPL-0038,ACC-10816,wrong person,0.95,Not the right person; IT lead handles software purchases
+RPL-0039,ACC-10409,curious,0.85,Asks about data residency setup for EU customers
+RPL-0040,ACC-10848,wrong person,0.95,Not the right person; IT lead handles software purchases
+RPL-0041,ACC-10911,curious,0.85,Asks how permissions work across teamspaces for security review
+RPL-0042,ACC-10603,not interested,0.95,Already consolidating on Microsoft Loop and asks no follow up
+RPL-0043,ACC-11081,not interested,0.98,Declines paying for docs tool and asks to stop emailing
+RPL-0044,ACC-10219,curious,0.9,Compares Notion to Confluence while looking at both options
+RPL-0045,ACC-10197,curious,0.88,Asks exploratory question about importing Confluence spaces preserving history
+RPL-0046,ACC-10723,out of office,0.97,Out of office with limited email access until returning
+RPL-0047,ACC-10123,ready to talk,0.98,Requests Enterprise cost for 71 users and a contract
+RPL-0048,ACC-10461,not interested,0.98,Declines paying for docs tool and asks to stop emailing
+RPL-0049,ACC-10857,wrong person,0.97,Says procurement decides anything with more than 19 users
+RPL-0050,ACC-11033,curious,0.9,Compares Notion to Confluence while looking at both options
+RPL-0051,ACC-11082,out of office,0.97,Out of office with limited email access until returning
+RPL-0052,ACC-10932,curious,0.9,Trialling tools for 140-person team and asks wiki advantages
+RPL-0053,ACC-10076,not interested,0.95,University student requests free Plus for club of 91 people
+RPL-0054,ACC-10867,not interested,0.97,Already signed with Confluence for whole company
+RPL-0055,ACC-10716,not interested,0.98,Explicitly says not interested with no further engagement
+RPL-0056,ACC-10828,curious,0.88,Asks whether Business includes SAML SSO and audit logs
+RPL-0057,ACC-10435,wrong person,0.97,Says IT lead handles software purchases instead
+RPL-0058,ACC-10640,out of office,0.95,On leave until the 2nd and will respond then
+RPL-0059,ACC-10350,not interested,0.98,Explicitly says not interested with no further engagement
+RPL-0060,ACC-10661,curious,0.9,Trialling tools for 36-person team and asks wiki advantages
+RPL-0061,ACC-10491,not now,0.95,"Budgets frozen until next year, asks to check back in Q1"
+RPL-0062,ACC-10333,not now,0.9,"Mid-reorg now, suggests maybe in a few months"
+RPL-0063,ACC-11125,ready to talk,0.98,"Requests order form for Business, roughly 76 seats, start next month"
+RPL-0064,ACC-10555,not interested,0.97,"Just signed with Confluence for whole company, all set"
+RPL-0065,ACC-10814,not interested,0.97,"Just signed with Confluence for whole company, all set"
+RPL-0066,ACC-10309,curious,0.95,"Asks how Notion compares to Confluence, looking at both"
+RPL-0067,ACC-10085,not now,0.9,"Keep posted, could revisit after planning cycle"
+RPL-0068,ACC-11033,not interested,0.98,"Does not plan to pay for docs tool, stop emailing"
+RPL-0069,ACC-10934,not interested,0.96,"Consolidating on Microsoft Loop, no need to follow up"
+RPL-0070,ACC-10562,not now,0.92,Loves product but happy on free plan for moment
+RPL-0071,ACC-11150,ready to talk,0.98,"Requests pricing for about 93 seats on Business, annual billing"
+RPL-0072,ACC-11016,out of office,0.98,"Out of office with limited email access, will reply later"
+RPL-0073,ACC-10745,not interested,0.97,"Just signed with Confluence for whole company, all set"
+RPL-0074,ACC-10521,not interested,0.96,"Consolidating on Microsoft Loop, no need to follow up"
+RPL-0075,ACC-10380,not interested,0.98,Explicitly asks to be removed from list
+RPL-0076,ACC-10528,not now,0.95,"Budgets frozen until next year, asks to check back in Q1"
+RPL-0077,ACC-10892,ready to talk,0.88,"36 people already, asks process to upgrade everyone and get SSO"
+RPL-0078,ACC-10066,not interested,0.98,Explicitly asks to be removed from list
+RPL-0079,ACC-10420,not interested,0.97,"Says unsubscribe, declining further contact"
+RPL-0080,ACC-10232,curious,0.85,Asks how permissions work across teamspaces for security review
+RPL-0081,ACC-10054,curious,0.88,Asks how permissions work across teamspaces for security review
+RPL-0082,ACC-11032,curious,0.92,Trialling tools for 118-person team and asks what makes Notion better
+RPL-0083,ACC-10870,not now,0.94,Might look later but says not a priority right now
+RPL-0084,ACC-10497,not now,0.94,Might look later but says not a priority right now
+RPL-0085,ACC-10589,not now,0.9,Loves product but happy on free plan for moment
+RPL-0086,ACC-10357,not interested,0.98,Explicitly asks to be removed from list
+RPL-0087,ACC-10880,out of office,0.97,Out of office with limited email access until return
+RPL-0088,ACC-10462,curious,0.9,Asks whether Business includes SAML SSO and audit logs
+RPL-0089,ACC-10888,curious,0.9,Asks whether Business includes SAML SSO and audit logs
+RPL-0090,ACC-10972,wrong person,0.93,Only uses for own notes and refers to ops manager
+RPL-0091,ACC-10918,curious,0.88,Asks how permissions work across teamspaces for security review
+RPL-0092,ACC-10710,not interested,0.97,Just signed with Confluence for whole company
+RPL-0093,ACC-11150,out of office,0.96,On leave until the 2nd and will respond then
+RPL-0094,ACC-10726,not now,0.92,"Could revisit after planning cycle, asks to keep posted"
+RPL-0095,ACC-10802,curious,0.86,Asks about Jira and Slack sync deciding factor
+RPL-0096,ACC-10027,curious,0.9,Asks exploratory question about EU data residency setup
+RPL-0097,ACC-10508,curious,0.93,Compares Notion to Confluence while looking at both
+RPL-0098,ACC-10492,out of office,0.95,Travelling this week and will reply when able
+RPL-0099,ACC-11145,wrong person,0.96,Forwarding to head of engineering who owns tooling decisions
+RPL-0100,ACC-10286,wrong person,0.97,Not right person; IT lead handles software purchases
+RPL-0101,ACC-10513,curious,0.9,Asks exploratory question about EU data residency setup
+RPL-0102,ACC-11119,not interested,0.99,"Explicitly declines with 'Not interested, thanks'"
+RPL-0103,ACC-10325,not now,0.9,Loves product but happy on free plan for moment
+RPL-0104,ACC-10047,not now,0.9,Loves product but happy on free plan for moment
+RPL-0105,ACC-10817,not interested,0.95,Already signed with Confluence for whole company
+RPL-0106,ACC-10680,curious,0.9,Asks how to import Confluence spaces preserving history
+RPL-0107,ACC-11079,not now,0.95,"Defers due to mid-reorg, maybe in a few months"
+RPL-0108,ACC-10751,not now,0.9,Asks to revisit after planning cycle
+RPL-0109,ACC-10152,out of office,0.98,Out of office with limited email access until return
+RPL-0110,ACC-10659,not now,0.95,Not this quarter; free plan works for now
+RPL-0111,ACC-10759,curious,0.9,Asks if Notion syncs with Jira and Slack
+RPL-0112,ACC-10646,not interested,0.98,Will not pay and asks to stop emailing
+RPL-0113,ACC-10842,not now,0.95,"Defers due to mid-reorg, maybe in a few months"
+RPL-0114,ACC-10635,not interested,0.99,"Explicitly declines with 'Not interested, thanks'"
+RPL-0115,ACC-10223,not interested,0.98,Requests removal from mailing list
+RPL-0116,ACC-10198,out of office,0.9,Mailbox not monitored; directs urgent matters to front desk
+RPL-0117,ACC-10110,curious,0.9,Asks exploratory question about EU data residency setup
+RPL-0118,ACC-11056,not now,0.9,Asks to revisit after planning cycle
+RPL-0119,ACC-11105,curious,0.95,Compares Notion to Confluence while looking at both
+RPL-0120,ACC-10378,out of office,0.98,On leave until the 2nd and will respond then
+RPL-0121,ACC-10486,wrong person,0.97,"Procurement decides for more than 23 users, not sender."
+RPL-0122,ACC-10053,not interested,0.98,"Sender explicitly says not interested, thanks."
+RPL-0123,ACC-10394,not now,0.95,"Interested but budgets frozen until next year, check back Q1."
+RPL-0124,ACC-10759,not interested,0.96,"Already consolidating on Microsoft Loop, no need to follow up."
+RPL-0125,ACC-10287,wrong person,0.97,"Procurement decides for more than 87 users, not sender."
+RPL-0126,ACC-10413,not now,0.94,"Might look later, but not a priority right now."
+RPL-0127,ACC-10381,curious,0.93,Asks exploratory question about data residency setup for EU customers.
+RPL-0128,ACC-10374,not interested,0.96,"Just signed with Confluence company-wide, so already all set."
+RPL-0129,ACC-10529,wrong person,0.92,"Intern cannot make call, refers to office manager instead."
+RPL-0130,ACC-10078,curious,0.94,"Trialling tools for 41-person team, asks what makes Notion better."
+RPL-0131,ACC-10949,not now,0.93,Loves product but happy on free plan for moment.
+RPL-0132,ACC-10620,not now,0.95,"Interested but budgets frozen until next year, check back Q1."
+RPL-0133,ACC-10002,curious,0.9,Asks how permissions work across teamspaces for security review.
+RPL-0134,ACC-10395,not interested,0.98,Asks to be removed from this mailing list.
+RPL-0135,ACC-11160,not now,0.94,"Might look later, but not a priority right now."
+RPL-0136,ACC-11116,curious,0.95,"Compares Notion to Confluence for engineering docs, looking at both."
+RPL-0137,ACC-10058,curious,0.9,Asks how permissions work across teamspaces for security review.
+RPL-0138,ACC-11097,not now,0.94,"Not this quarter, free plan works for now."
+RPL-0139,ACC-10791,not now,0.93,"Could revisit after planning cycle, asks to keep posted."
+RPL-0140,ACC-11105,wrong person,0.89,"Uses for own notes, refers to ops manager for decision."
+RPL-0141,ACC-10332,not interested,0.97,"Already signed with Confluence company-wide, so they are all set"
+RPL-0142,ACC-10922,not now,0.96,Interested later but explicitly says not a priority right now
+RPL-0143,ACC-10709,not now,0.96,"Defers to later, stating it is not a priority right now"
+RPL-0144,ACC-11053,curious,0.94,Asks exploratory question about EU data residency setup
+RPL-0145,ACC-10493,curious,0.95,Trialling alternatives for 41-person team and asks comparative wiki question
+RPL-0146,ACC-10092,not now,0.97,Defers this quarter because free plan works for now
+RPL-0147,ACC-10164,not interested,0.99,"Explicitly declines saying not interested, thanks"
+RPL-0148,ACC-11079,not now,0.96,Might look later but not priority right now
+RPL-0149,ACC-11057,not now,0.96,"Might look later, just not priority right now"
+RPL-0150,ACC-10007,curious,0.94,Asks about data residency setup for EU customers
+RPL-0151,ACC-10879,ready to talk,0.98,Requests pricing for about 102 seats on Business annual billing
+RPL-0152,ACC-10811,not now,0.97,Not this quarter; satisfied with free plan for now
+RPL-0153,ACC-11105,curious,0.95,Trialling tools for 77-person team and asks what makes Notion better
+RPL-0154,ACC-10850,wrong person,0.97,Not right person; IT lead handles software purchases
+RPL-0155,ACC-10773,not now,0.97,"Defers not this quarter, free plan works for now"
+RPL-0156,ACC-10774,curious,0.95,"Compares Notion to Confluence for engineering docs, evaluating both"
+RPL-0157,ACC-11155,not now,0.96,"Might look later, just not priority right now"
+RPL-0158,ACC-10432,wrong person,0.94,"Intern cannot make call, refers to office manager"
+RPL-0159,ACC-10670,not now,0.96,"Defers interest to later, not priority right now"
+RPL-0160,ACC-10273,curious,0.93,Asks exploratory Jira and Slack sync question to decide
+RPL-0161,ACC-10689,wrong person,0.95,Forwarding to head of engineering who owns tooling decisions
+RPL-0162,ACC-10340,not now,0.9,Loves product but happy on free plan for moment
+RPL-0163,ACC-11099,not interested,0.99,"Explicitly says not interested, thanks"
+RPL-0164,ACC-10146,curious,0.9,Trialling few tools for 30-person team and asking comparative question
+RPL-0165,ACC-10558,not interested,0.95,"Says unsubscribe, requesting removal from outreach"
+RPL-0166,ACC-10280,wrong person,0.95,"Intern cannot make call, directs to office manager"
+RPL-0167,ACC-10113,curious,0.9,Trialling few tools for 24-person team and asking comparative question
+RPL-0168,ACC-10642,out of office,0.9,"Travelling this week and will reply later, absence notice"
+RPL-0169,ACC-10081,not now,0.95,"Interested but budgets frozen until next year, check back Q1"
+RPL-0170,ACC-10739,curious,0.85,Asks exploratory sync question with Jira and Slack
+RPL-0171,ACC-11134,not interested,0.98,Asks to be removed from this list
+RPL-0172,ACC-10506,not now,0.95,"Not this quarter, free plan works for now"
+RPL-0173,ACC-10408,not now,0.9,"Mid-reorg now, maybe in a few months"
+RPL-0174,ACC-10577,ready to talk,0.95,"90 people already, asks process to upgrade everyone and get SSO"
+RPL-0175,ACC-10290,curious,0.85,Asks whether Business includes SAML SSO and audit logs
+RPL-0176,ACC-10361,ready to talk,0.85,Asks volume discount above 22 seats comparing quote
+RPL-0177,ACC-10226,wrong person,0.95,Forwarding to head of engineering who owns tooling decisions
+RPL-0178,ACC-10221,not now,0.95,"Interested but budgets frozen until next year, check back Q1"
+RPL-0179,ACC-10292,ready to talk,0.85,Asks volume discount above 26 seats comparing quote
+RPL-0180,ACC-10822,not now,0.9,"Mid-reorg now, maybe in a few months"
+RPL-0181,ACC-10669,out of office,0.98,"Automated absence notice stating on leave until the 2nd, will respond then."
+RPL-0182,ACC-10905,not now,0.95,"Interested but budgets frozen until next year, asks to check back in Q1."
+RPL-0183,ACC-10488,wrong person,0.97,States wrong person and procurement decides for more than 69 users.
+RPL-0184,ACC-10772,ready to talk,0.94,"Asks process to upgrade 64 people and get SSO, a purchase step."
+RPL-0185,ACC-10741,not interested,0.99,Explicitly asks to be removed from this list.
+RPL-0186,ACC-10559,wrong person,0.93,Says only uses it personally and directs to ops manager.
+RPL-0187,ACC-10989,not now,0.92,"Defers interest until after their planning cycle, asks to keep posted."
+RPL-0188,ACC-10384,out of office,0.96,"Absence notice travelling this week, will reply when able."
+RPL-0189,ACC-10298,curious,0.9,Asks exploratory question whether Notion syncs with Jira and Slack.
+RPL-0190,ACC-10619,ready to talk,0.98,"Requests order form for Business, roughly 58 seats, to start next month."
+RPL-0191,ACC-10674,ready to talk,0.88,Finance lead needs quote for 17 seats before month end.
+RPL-0192,ACC-10117,out of office,0.98,"Automated absence notice stating on leave until the 2nd, will respond then."
+RPL-0193,ACC-10324,curious,0.9,Asks exploratory question how permissions work across teamspaces for security.
+RPL-0194,ACC-10798,curious,0.9,Asks exploratory question how permissions work across teamspaces for security.
+RPL-0195,ACC-10018,curious,0.9,Asks exploratory question how permissions work across teamspaces for security.
+RPL-0196,ACC-10639,not now,0.94,Loves product but happy on free plan for the moment.
+RPL-0197,ACC-10839,wrong person,0.97,States wrong person and procurement decides for more than 9 users.
+RPL-0198,ACC-10785,wrong person,0.95,"Intern cannot make call, directs to office manager instead."
+RPL-0199,ACC-10503,wrong person,0.96,Forwarding to head of engineering who owns tooling decisions.
+RPL-0200,ACC-10204,not now,0.92,"Defers interest until after their planning cycle, asks to keep posted."
+RPL-0201,ACC-10019,curious,0.92,Asks whether Business includes SAML SSO and audit logs or Enterprise only
+RPL-0202,ACC-10851,wrong person,0.95,Uses it for own notes and directs to ops manager for decision
+RPL-0203,ACC-10280,curious,0.92,Asks exploratory question about data residency setup for EU customers
+RPL-0204,ACC-10298,not interested,0.97,Simply says Unsubscribe with no buying interest expressed
+RPL-0205,ACC-10202,not now,0.95,"Interested but budgets frozen until next year, check back Q1"
+RPL-0206,ACC-11154,curious,0.92,Asks exploratory question about data residency setup for EU customers
+RPL-0207,ACC-10093,wrong person,0.95,Uses it for own notes and directs to ops manager for decision
+RPL-0208,ACC-10541,curious,0.92,Asks how to import Confluence spaces without losing page history
+RPL-0209,ACC-11156,not interested,0.97,Simply says Unsubscribe with no buying interest expressed
+RPL-0210,ACC-10362,wrong person,0.95,Intern cannot make call and refers to office manager
+RPL-0211,ACC-10695,wrong person,0.96,Says procurement decides on anything with more than 95 users
+RPL-0212,ACC-10169,not now,0.9,Shows interest but defers revisit until after planning cycle
+RPL-0213,ACC-10830,curious,0.9,Asks to show how permissions work across teamspaces for security
+RPL-0214,ACC-10209,not interested,0.97,Requests removal from list with no buying interest
+RPL-0215,ACC-10472,not interested,0.96,University student requests student discount for class Plus access
+RPL-0216,ACC-10713,out of office,0.95,On leave until the 2nd and will respond then
+RPL-0217,ACC-10734,wrong person,0.95,Uses it for own notes and directs to ops manager for decision
+RPL-0218,ACC-10603,not interested,0.97,Requests removal from list with no buying interest
+RPL-0219,ACC-10380,wrong person,0.96,Not right person; IT lead handles software purchases
+RPL-0220,ACC-10615,curious,0.9,Asks to show how permissions work across teamspaces for security
+RPL-0221,ACC-10928,not interested,0.97,"Already signed with Confluence for whole company, all set."
+RPL-0222,ACC-10763,out of office,0.95,"Travelling this week and will reply later, no buying intent."
+RPL-0223,ACC-11063,not interested,0.99,Explicitly asks to be removed from list.
+RPL-0224,ACC-10495,ready to talk,0.9,Asks volume discount above 100 seats while comparing quotes.
+RPL-0225,ACC-11004,not interested,0.99,"Directly says not interested, thanks."
+RPL-0226,ACC-10322,not interested,0.98,Does not plan to pay and asks to stop emailing.
+RPL-0227,ACC-10342,out of office,0.92,"Mailbox not monitored, directs urgent matters to front desk."
+RPL-0228,ACC-10694,not now,0.96,"Interested but budgets frozen until next year, check back Q1."
+RPL-0229,ACC-10379,not now,0.95,"Not this quarter, free plan works for now."
+RPL-0230,ACC-10377,not interested,0.99,"Directly says not interested, thanks."
+RPL-0231,ACC-11126,not interested,0.97,"Consolidating on Microsoft Loop, no need to follow up."
+RPL-0232,ACC-10046,not interested,0.99,"Directly says not interested, thanks."
+RPL-0233,ACC-10523,ready to talk,0.93,Finance lead needs quote for 61 seats before month end.
+RPL-0234,ACC-10324,not now,0.94,Loves product but happy on free plan for moment.
+RPL-0235,ACC-10871,not interested,0.99,"Says unsubscribe, requesting removal from emails."
+RPL-0236,ACC-10835,not now,0.95,"Not this quarter, free plan works for now."
+RPL-0237,ACC-10531,wrong person,0.97,Forwarding to head of engineering who owns tooling decisions.
+RPL-0238,ACC-10458,not now,0.95,"Not this quarter, free plan works for now."
+RPL-0239,ACC-10406,not interested,0.99,"Says unsubscribe, requesting removal from emails."
+RPL-0240,ACC-10576,not interested,0.99,"Says unsubscribe, requesting removal from emails."
+RPL-0241,ACC-10329,not interested,0.95,"Already consolidating on Microsoft Loop, declines further follow-up."
+RPL-0242,ACC-10551,not now,0.95,"Interested but budgets frozen until next year, suggests Q1 revisit."
+RPL-0243,ACC-11036,curious,0.9,Asks exploratory question about how permissions work across teamspaces.
+RPL-0244,ACC-11079,ready to talk,0.98,"Requests order form for Business, roughly 140 seats, start next month."
+RPL-0245,ACC-11188,out of office,0.9,"Mailbox not monitored, directs urgent matters to front desk."
+RPL-0246,ACC-10111,not now,0.92,"Good timing in theory but mid-reorg, maybe in a few months."
+RPL-0247,ACC-10191,ready to talk,0.93,Asks volume discount above 29 seats while comparing quotes
+RPL-0248,ACC-10740,not interested,0.99,"Explicitly declines, stating not interested, thanks."
+RPL-0249,ACC-10646,not interested,0.95,"Already consolidating on Microsoft Loop, declines further follow-up."
+RPL-0250,ACC-10884,not interested,0.95,"Already consolidating on Microsoft Loop, declines further follow-up."
+RPL-0251,ACC-10050,not now,0.95,Loves product but happy on free plan for the moment.
+RPL-0252,ACC-10849,not now,0.95,"Interested but budgets frozen until next year, suggests Q1 revisit."
+RPL-0253,ACC-10211,curious,0.95,"Trialling few tools for 128-person team, asks what makes Notion better."
+RPL-0254,ACC-10315,not interested,0.98,University student request for free Plus for club of about 24 people.
+RPL-0255,ACC-11000,curious,0.92,Asks exploratory sync question with Jira and Slack to decide.
+RPL-0256,ACC-10740,out of office,0.9,"Travelling this week, will reply when able, no buying intent."
+RPL-0257,ACC-10900,ready to talk,0.98,"Requests order form for Business, roughly 29 seats, start next month."
+RPL-0258,ACC-10239,ready to talk,0.98,"Requests order form for Business, roughly 133 seats, start next month."
+RPL-0259,ACC-10474,not interested,0.98,Asks to be removed from this list.
+RPL-0260,ACC-10529,not now,0.92,"Asks to keep posted, could revisit after planning cycle."
+RPL-0261,ACC-10396,curious,0.95,Asks whether Business includes SAML SSO and audit logs or Enterprise only
+RPL-0262,ACC-11034,ready to talk,0.85,Asks volume discount above 30 seats while comparing quote to Confluence
+RPL-0263,ACC-10813,not interested,0.99,"Explicitly says not interested, thanks, with no further engagement"
+RPL-0264,ACC-10626,not now,0.95,Defers this quarter because free plan works for now
+RPL-0265,ACC-10226,wrong person,0.95,Uses it for own notes and refers to ops manager
+RPL-0266,ACC-10530,not now,0.95,"Interested but budgets frozen until next year, check back Q1"
+RPL-0267,ACC-10594,wrong person,0.98,Says wrong person; procurement decides for more than 87 users
+RPL-0268,ACC-10952,wrong person,0.95,Uses it for own notes and refers to ops manager
+RPL-0269,ACC-10017,wrong person,0.97,Not right person; IT lead handles software purchases
+RPL-0270,ACC-10128,wrong person,0.95,Uses it for own notes and refers to ops manager
+RPL-0271,ACC-10993,not interested,0.99,Asks to be removed from this list
+RPL-0272,ACC-10932,not now,0.95,Defers this quarter because free plan works for now
+RPL-0273,ACC-10624,not interested,0.98,"Says unsubscribe, requesting removal from list"
+RPL-0274,ACC-10779,wrong person,0.95,"Intern cannot make call, refers to office manager"
+RPL-0275,ACC-11159,curious,0.95,Asks whether Business includes SAML SSO and audit logs or Enterprise only
+RPL-0276,ACC-11005,curious,0.95,Asks whether Business includes SAML SSO and audit logs or Enterprise only
+RPL-0277,ACC-10731,ready to talk,0.9,Has 23 people and asks process to upgrade everyone with SSO
+RPL-0278,ACC-10373,ready to talk,0.99,"Ready to move team, asks Enterprise cost for 99 users and contract"
+RPL-0279,ACC-10825,curious,0.92,"Asks how Notion compares to Confluence, looking at both"
+RPL-0280,ACC-10020,not interested,0.99,"Explicitly says not interested, thanks, with no further engagement"
+RPL-0281,ACC-10335,ready to talk,0.98,Requests Enterprise pricing for 82 users and a contract to move team.
+RPL-0282,ACC-10292,not now,0.95,"Defers due to mid-reorg, suggests maybe in a few months."
+RPL-0283,ACC-10654,not interested,0.97,"Simply says Unsubscribe, requesting removal from emails."
+RPL-0284,ACC-10200,curious,0.96,Asks how Notion compares to Confluence while evaluating both options.
+RPL-0285,ACC-11153,not now,0.94,Says might look later but not a priority right now.
+RPL-0286,ACC-10511,not interested,0.97,Declines paying for a docs tool and asks to stop emailing.
+RPL-0287,ACC-10862,curious,0.93,Asks about Jira and Slack sync as deciding product question.
+RPL-0288,ACC-10570,curious,0.84,Asks exploratory question about importing Confluence spaces preserving history.
+RPL-0289,ACC-10467,not now,0.96,"Interested but budgets frozen until next year, suggests Q1 follow-up."
+RPL-0290,ACC-10238,not interested,0.96,"Already consolidating on Microsoft Loop, says no follow-up needed."
+RPL-0291,ACC-10335,not interested,0.97,"Simply says Unsubscribe, requesting removal from emails."
+RPL-0292,ACC-10539,curious,0.93,Asks about Jira and Slack sync as deciding product question.
+RPL-0293,ACC-10582,not interested,0.97,"Simply says Unsubscribe, requesting removal from emails."
+RPL-0294,ACC-10857,not now,0.96,"Interested but budgets frozen until next year, suggests Q1 follow-up."
+RPL-0295,ACC-10510,out of office,0.97,"Absence notice: on leave until the 2nd, will respond then."
+RPL-0296,ACC-10986,curious,0.94,Asks exploratory question about data residency setup for EU customers.
+RPL-0297,ACC-10625,not now,0.94,"Says might look later, just not a priority right now."
+RPL-0298,ACC-11075,not interested,0.96,"Already consolidating on Microsoft Loop, says no follow-up needed."
+RPL-0299,ACC-10984,not interested,0.96,"Already consolidating on Microsoft Loop, says no follow-up needed."
+RPL-0300,ACC-11113,curious,0.96,Asks how Notion compares to Confluence while evaluating both options.
+RPL-0301,ACC-10002,curious,0.92,Asks exploratory question about importing Confluence spaces without losing page history
+RPL-0302,ACC-10123,curious,0.95,Trialling alternatives for 80-person team and asks what makes Notion better for wikis
+RPL-0303,ACC-10861,curious,0.95,Compares Notion to Confluence for engineering docs while looking at both
+RPL-0304,ACC-10752,not interested,0.88,"University student asks about cost for students after graduation, treated as student discount request"
+RPL-0305,ACC-11091,not interested,0.96,Already consolidating on Microsoft Loop and says no need to follow up
+RPL-0306,ACC-10449,not interested,0.98,"Says unsubscribe, requesting removal from emails"
+RPL-0307,ACC-10882,ready to talk,0.98,Requests Enterprise cost for 32 users and asks to send a contract
+RPL-0308,ACC-11182,not interested,0.98,"Explicitly declines saying not interested, thanks"
+RPL-0309,ACC-10959,out of office,0.94,"Travelling this week and will reply later, absence notice without buying intent"
+RPL-0310,ACC-10041,curious,0.9,Asks exploratory sync question with Jira and Slack that would decide choice
+RPL-0311,ACC-10779,not interested,0.98,"Explicitly declines saying not interested, thanks"
+RPL-0312,ACC-10444,not now,0.95,"Interested in theory but mid-reorg, suggests maybe in a few months"
+RPL-0313,ACC-10007,curious,0.95,Trialling alternatives for 123-person team and asks what makes Notion better for wikis
+RPL-0314,ACC-11051,out of office,0.93,Mailbox not monitored automated notice directing urgent matters to front desk
+RPL-0315,ACC-10224,not interested,0.96,Already consolidating on Microsoft Loop and says no need to follow up
+RPL-0316,ACC-10019,not interested,0.97,Says they do not plan to pay and asks to stop emailing
+RPL-0317,ACC-10865,curious,0.88,Asks exploratory question whether SAML SSO and audit logs require Enterprise
+RPL-0318,ACC-10301,not now,0.95,"Interested in theory but mid-reorg, suggests maybe in a few months"
+RPL-0319,ACC-10727,not interested,0.98,"Says unsubscribe, requesting removal from emails"
+RPL-0320,ACC-10327,not now,0.95,"Interested but budgets frozen until next year, asks to check back in Q1"
+RPL-0321,ACC-10592,not now,0.95,"Defers this quarter, satisfied with free plan for now"
+RPL-0322,ACC-10223,not now,0.92,Likes product but happy on free plan for moment
+RPL-0323,ACC-10155,not interested,0.98,Explicitly declines interest with no further engagement
+RPL-0324,ACC-10852,not now,0.94,"Interested but mid-reorg, suggests revisiting in a few months"
+RPL-0325,ACC-11073,curious,0.95,Asks exploratory question about SAML SSO availability by plan
+RPL-0326,ACC-10755,curious,0.93,Asks exploratory integration question that would decide adoption
+RPL-0327,ACC-10125,not interested,0.97,"Requests unsubscribe, indicating no interest in further emails"
+RPL-0328,ACC-10486,out of office,0.9,"Travelling this week, will reply later; absence notice"
+RPL-0329,ACC-10972,not interested,0.96,University student requests free Plus for club of 25 people
+RPL-0330,ACC-10296,not interested,0.97,Declines paying and asks to stop emailing
+RPL-0331,ACC-10382,out of office,0.88,Unmonitored mailbox directs urgent matters to front desk
+RPL-0332,ACC-10911,ready to talk,0.98,Requests order form for Business for roughly 96 seats
+RPL-0333,ACC-10192,curious,0.95,"Trialling alternatives for 61-person team, asks comparative wiki question"
+RPL-0334,ACC-10582,curious,0.93,Asks exploratory Jira and Slack sync question deciding adoption
+RPL-0335,ACC-10099,curious,0.94,Asks exploratory question about EU data residency setup
+RPL-0336,ACC-10321,not now,0.93,"Defers interest, says not a priority right now"
+RPL-0337,ACC-10765,wrong person,0.95,"Intern cannot decide, refers to office manager"
+RPL-0338,ACC-10971,out of office,0.97,"Out of office with limited access, will reply later"
+RPL-0339,ACC-10434,curious,0.92,Asks exploratory question how teamspace permissions work
+RPL-0340,ACC-11183,not interested,0.98,Explicitly declines interest with no further engagement
+RPL-0341,ACC-10528,not now,0.95,"Defers to after planning cycle, showing interest but not now."
+RPL-0342,ACC-10382,not now,0.94,"Says might look later, not a priority right now."
+RPL-0343,ACC-10003,curious,0.88,Asks exploratory question about EU data residency setup.
+RPL-0344,ACC-10058,not now,0.95,"Defers to after planning cycle, showing interest but not now."
+RPL-0345,ACC-10253,ready to talk,0.98,Requests pricing for 28 seats on Business with annual billing.
+RPL-0346,ACC-10695,not now,0.96,"Defers this quarter, free plan works for now."
+RPL-0347,ACC-10497,not now,0.95,"Defers to after planning cycle, showing interest but not now."
+RPL-0348,ACC-11190,not interested,0.98,Declines paying for docs tool and asks to stop emailing.
+RPL-0349,ACC-10888,curious,0.92,Asks exploratory question about importing Confluence without losing history.
+RPL-0350,ACC-11118,not now,0.96,"Interested but budgets frozen until next year, check back Q1."
+RPL-0351,ACC-10620,wrong person,0.97,Forwards to head of engineering who owns tooling decisions.
+RPL-0352,ACC-10121,wrong person,0.97,Wrong person; procurement decides for more than 40 users.
+RPL-0353,ACC-10345,not interested,0.98,"Explicitly declines, saying not interested, thanks."
+RPL-0354,ACC-10951,curious,0.93,Asks exploratory question whether Business includes SAML SSO and audit logs.
+RPL-0355,ACC-10413,not now,0.94,"Says might look later, not a priority right now."
+RPL-0356,ACC-10461,ready to talk,0.98,"Ready to move team, asks Enterprise cost for 23 users and contract."
+RPL-0357,ACC-10882,wrong person,0.97,Forwards to head of engineering who owns tooling decisions.
+RPL-0358,ACC-10036,curious,0.94,"Trialling alternatives for 53-person team, asks what makes Notion better."
+RPL-0359,ACC-10961,not now,0.96,"Interested but budgets frozen until next year, check back Q1."
+RPL-0360,ACC-10506,not interested,0.98,Declines paying for docs tool and asks to stop emailing.
+RPL-0361,ACC-11120,curious,0.95,Asks how Notion compares to Confluence while evaluating both options
+RPL-0362,ACC-10952,curious,0.9,Asks exploratory question about importing Confluence spaces preserving page history
+RPL-0363,ACC-10535,not now,0.95,Shows possible future interest but says not a priority now
+RPL-0364,ACC-11145,not interested,0.98,Declines paying for a docs tool and asks to stop emailing
+RPL-0365,ACC-10454,not interested,0.98,Explicitly asks to be removed from the mailing list
+RPL-0366,ACC-11112,curious,0.9,Asks exploratory question about importing Confluence spaces preserving page history
+RPL-0367,ACC-10204,not interested,0.88,"University student asks about student cost after graduation, treated as student discount request"
+RPL-0368,ACC-10089,not interested,0.98,Explicitly asks to be removed from the mailing list
+RPL-0369,ACC-10448,not interested,0.97,States company just signed with Confluence and is all set
+RPL-0370,ACC-10689,wrong person,0.96,Forwards to head of engineering who owns tooling decisions
+RPL-0371,ACC-10047,wrong person,0.96,Forwards to head of engineering who owns tooling decisions
+RPL-0372,ACC-10975,not interested,0.88,"University student asks about student cost after graduation, treated as student discount request"
+RPL-0373,ACC-10461,curious,0.9,Asks exploratory question about importing Confluence spaces preserving page history
+RPL-0374,ACC-10457,out of office,0.92,Absence reply says travelling this week and will respond later
+RPL-0375,ACC-10591,not now,0.95,"Interested but budgets frozen until next year, suggests checking back Q1"
+RPL-0376,ACC-10353,curious,0.9,Asks exploratory question about importing Confluence spaces preserving page history
+RPL-0377,ACC-10969,curious,0.92,Asks exploratory question about how permissions work across teamspaces
+RPL-0378,ACC-10827,not now,0.96,Defers this quarter because free plan works for now
+RPL-0379,ACC-10134,ready to talk,0.98,Requests order form for Business for roughly 38 seats to start next month
+RPL-0380,ACC-10500,not interested,0.88,"University student asks about student cost after graduation, treated as student discount request"
+RPL-0381,ACC-11034,curious,0.9,"Asks about Jira and Slack sync to decide, exploratory question."
+RPL-0382,ACC-10998,not now,0.95,"Defers to later, says not a priority right now."
+RPL-0383,ACC-10822,curious,0.85,"Asks how permissions work across teamspaces, exploratory product question."
+RPL-0384,ACC-10521,not now,0.95,Loves product but happy on free plan for moment.
+RPL-0385,ACC-10664,not interested,0.99,"Explicitly declines, says not interested thanks."
+RPL-0386,ACC-10297,curious,0.95,"Trialling alternatives for 103-person team, asks what makes Notion better for wikis."
+RPL-0387,ACC-10981,not interested,0.98,"Says unsubscribe, asks to be removed from emails."
+RPL-0388,ACC-10170,not now,0.95,"Mid-reorg now, suggests maybe in a few months."
+RPL-0389,ACC-10751,out of office,0.9,"Travelling this week, will reply when back, absence notice."
+RPL-0390,ACC-11183,not interested,0.99,"Explicitly declines, says not interested thanks."
+RPL-0391,ACC-10431,not now,0.95,"Mid-reorg now, suggests maybe in a few months."
+RPL-0392,ACC-10181,not interested,0.95,"Consolidating on Microsoft Loop, no need to follow up."
+RPL-0393,ACC-10739,ready to talk,0.98,"Ready to move, asks Enterprise cost for 121 users and contract."
+RPL-0394,ACC-11189,not interested,0.97,"Won't pay for docs tool, asks to stop emailing."
+RPL-0395,ACC-10117,not now,0.95,Loves product but happy on free plan for moment.
+RPL-0396,ACC-10435,curious,0.95,"Trialling alternatives for 89-person team, asks what makes Notion better for wikis."
+RPL-0397,ACC-10953,curious,0.9,Asks exploratory question about data residency for EU customers.
+RPL-0398,ACC-11097,not now,0.95,"Mid-reorg now, suggests maybe in a few months."
+RPL-0399,ACC-10773,not interested,0.98,Asks to be removed from this list.
+RPL-0400,ACC-11038,ready to talk,0.9,"Has 83 people, asks process to upgrade everyone and get SSO."
+RPL-0401,ACC-10307,out of office,0.98,Automated absence notice says out of office with limited email access.
+RPL-0402,ACC-10293,curious,0.96,Trialling a few tools for 17-person team and asking what makes Notion better.
+RPL-0403,ACC-10781,not interested,0.99,Explicitly asks to be removed from this list.
+RPL-0404,ACC-10733,not interested,0.97,Already consolidating on Microsoft Loop and says no need to follow up.
+RPL-0405,ACC-10795,out of office,0.98,Automated absence notice says out of office with limited email access.
+RPL-0406,ACC-11099,not now,0.97,Defers this quarter because free plan works for now.
+RPL-0407,ACC-10127,out of office,0.98,Automated absence notice says out of office with limited email access.
+RPL-0408,ACC-10600,curious,0.96,Trialling a few tools for 128-person team and asking what makes Notion better.
+RPL-0409,ACC-10369,not interested,0.99,Explicitly asks to be removed from this list.
+RPL-0410,ACC-10463,wrong person,0.98,Says wrong person; procurement decides anything with more than 34 users.
+RPL-0411,ACC-11162,out of office,0.88,"Mailbox not monitored; directs urgent matters to front desk, no buying intent."
+RPL-0412,ACC-10433,curious,0.93,Asks exploratory question whether Notion can sync with Jira and Slack.
+RPL-0413,ACC-10910,wrong person,0.98,Says wrong person; procurement decides anything with more than 107 users.
+RPL-0414,ACC-10354,curious,0.96,Trialling a few tools for 52-person team and asking what makes Notion better.
+RPL-0415,ACC-10535,not interested,0.92,"University study group asks Education plan price per student, treated as student discount request."
+RPL-0416,ACC-10559,ready to talk,0.98,Requests pricing for about 32 seats on Business with annual billing.
+RPL-0417,ACC-10401,not interested,0.99,"Explicitly says not interested, thanks."
+RPL-0418,ACC-10052,curious,0.94,Asks exploratory question about importing Confluence spaces without losing page history.
+RPL-0419,ACC-10859,not now,0.94,"Loves product but happy on free plan for the moment, deferring purchase."
+RPL-0420,ACC-10411,wrong person,0.98,Says wrong person; procurement decides anything with more than 8 users.
+RPL-0421,ACC-10199,out of office,0.95,"Travelling this week, will reply on return; absence notice without buying intent."
+RPL-0422,ACC-10467,not interested,0.98,"Explicitly says not interested, thanks, with no further engagement."
+RPL-0423,ACC-10104,curious,0.9,Asks exploratory question about importing Confluence spaces without losing history.
+RPL-0424,ACC-10630,out of office,0.97,"Out of office with limited email access, will reply when back."
+RPL-0425,ACC-10740,curious,0.9,Asks exploratory question about importing Confluence spaces without losing history.
+RPL-0426,ACC-10949,wrong person,0.92,Refers to ops manager as person to talk to about decision.
+RPL-0427,ACC-10240,not interested,0.95,"Already signed with Confluence company-wide, so all set."
+RPL-0428,ACC-10530,curious,0.93,Trialling tools for 169-person team and asks what makes Notion better.
+RPL-0429,ACC-10738,not now,0.93,Might look later but not a priority right now.
+RPL-0430,ACC-11035,curious,0.94,"Compares Notion to Confluence for engineering docs, looking at both."
+RPL-0431,ACC-11145,wrong person,0.93,"Intern cannot make call, refers to office manager instead."
+RPL-0432,ACC-10835,curious,0.9,Asks exploratory question about importing Confluence spaces without losing history.
+RPL-0433,ACC-10956,out of office,0.95,"Travelling this week, will reply on return; absence notice without buying intent."
+RPL-0434,ACC-10434,ready to talk,0.96,Finance lead needs quote for 103 seats before month end.
+RPL-0435,ACC-10957,not interested,0.97,Does not plan to pay and asks to stop emailing.
+RPL-0436,ACC-10220,not interested,0.98,"Explicitly says not interested, thanks, with no further engagement."
+RPL-0437,ACC-10325,curious,0.94,"Compares Notion to Confluence for engineering docs, looking at both."
+RPL-0438,ACC-10153,ready to talk,0.96,Finance lead needs quote for 34 seats before month end.
+RPL-0439,ACC-10402,out of office,0.95,"Travelling this week, will reply on return; absence notice without buying intent."
+RPL-0440,ACC-10954,not interested,0.97,Does not plan to pay and asks to stop emailing.
+RPL-0441,ACC-10968,wrong person,0.97,"Procurement decides for more than 19 users, not sender."
+RPL-0442,ACC-11132,curious,0.92,Asks how Notion compares to Confluence while evaluating both.
+RPL-0443,ACC-10764,not interested,0.98,Explicitly declines interest with no further engagement.
+RPL-0444,ACC-10284,not now,0.94,Defers revisit until after planning cycle.
+RPL-0445,ACC-10858,not interested,0.95,"Already consolidating on Microsoft Loop, no follow-up needed."
+RPL-0446,ACC-10281,not interested,0.98,Explicitly declines interest with no further engagement.
+RPL-0447,ACC-10397,wrong person,0.95,"Intern cannot decide, refers to office manager."
+RPL-0448,ACC-10180,ready to talk,0.94,Asks upgrade process for 30 people and SSO.
+RPL-0449,ACC-11043,curious,0.86,Asks about Jira and Slack sync capability.
+RPL-0450,ACC-10943,not interested,0.97,Requests unsubscribe and declines any further contact.
+RPL-0451,ACC-10201,wrong person,0.95,"Intern cannot decide, refers to office manager."
+RPL-0452,ACC-11043,curious,0.86,Asks exploratory question about EU data residency setup.
+RPL-0453,ACC-10059,not now,0.93,Interested but defers due to mid-reorg for months.
+RPL-0454,ACC-10954,not now,0.94,"Happy on free plan for the moment, deferring."
+RPL-0455,ACC-10631,not interested,0.96,Student discount request from k12 school class members.
+RPL-0456,ACC-10218,wrong person,0.97,Not decision maker; IT lead handles purchases.
+RPL-0457,ACC-11046,not now,0.94,Defers revisit until after planning cycle.
+RPL-0458,ACC-11047,curious,0.87,Asks whether Business includes SAML SSO and audit logs.
+RPL-0459,ACC-10841,not now,0.94,"Happy on free plan for the moment, deferring."
+RPL-0460,ACC-11043,not now,0.95,"Defers this quarter, satisfied with free plan now."
+RPL-0461,ACC-10522,not now,0.92,"Mid-reorg deferral, suggests maybe in a few months, showing delayed interest"
+RPL-0462,ACC-10235,curious,0.9,Asks exploratory question about how permissions work across teamspaces for security
+RPL-0463,ACC-11126,not now,0.95,Defers this quarter because free plan works for now
+RPL-0464,ACC-10974,ready to talk,0.95,"Asks process to upgrade all 46 people and get SSO, purchase step"
+RPL-0465,ACC-10965,not interested,0.98,"Explicitly asks to be removed from list, declining further contact"
+RPL-0466,ACC-11154,curious,0.9,Asks exploratory question about data residency setup for EU customers
+RPL-0467,ACC-10091,not interested,0.8,"University student asks student pricing cost after graduation, school-domain student request"
+RPL-0468,ACC-10561,ready to talk,0.88,Asks volume discount above 79 seats while comparing quote to Confluence
+RPL-0469,ACC-11052,not now,0.95,Defers this quarter because free plan works for now
+RPL-0470,ACC-10619,not interested,0.97,Declines paying for docs tool and asks to stop emailing
+RPL-0471,ACC-10717,wrong person,0.95,"Says not right person, IT lead handles software purchases decisions"
+RPL-0472,ACC-10551,wrong person,0.9,Personal notes user refers to ops manager who owns decision
+RPL-0473,ACC-10362,not interested,0.97,Declines paying for docs tool and asks to stop emailing
+RPL-0474,ACC-10734,out of office,0.97,"Automated absence notice, out of office with limited email access"
+RPL-0475,ACC-11185,curious,0.9,Asks exploratory question about how permissions work across teamspaces for security
+RPL-0476,ACC-10965,out of office,0.97,"Automated absence notice, out of office with limited email access"
+RPL-0477,ACC-10897,not interested,0.97,"Says unsubscribe, requesting removal and declining further contact"
+RPL-0478,ACC-10335,not now,0.95,Defers this quarter because free plan works for now
+RPL-0479,ACC-10799,not interested,0.97,Declines paying for docs tool and asks to stop emailing
+RPL-0480,ACC-10237,not now,0.92,Shows possible later interest but says not priority right now
+RPL-0481,ACC-10750,not now,0.9,"Says happy on free plan for moment, deferring purchase"
+RPL-0482,ACC-10125,not interested,0.98,Explicitly asks to be removed from list
+RPL-0483,ACC-10798,not now,0.9,Defers revisit until after planning cycle ends
+RPL-0484,ACC-10942,not now,0.9,Defers revisit until after planning cycle ends
+RPL-0485,ACC-10757,wrong person,0.92,"Intern cannot decide, directs to office manager"
+RPL-0486,ACC-10459,curious,0.9,Asks exploratory question about importing Confluence spaces
+RPL-0487,ACC-10230,not interested,0.95,University study group asks education pricing per student
+RPL-0488,ACC-10587,curious,0.88,Asks exploratory question about EU data residency setup
+RPL-0489,ACC-10216,not now,0.95,"Defers this quarter, satisfied with free plan now"
+RPL-0490,ACC-10354,not interested,0.97,"Says unsubscribe, requesting removal from emails"
+RPL-0491,ACC-10744,not now,0.92,"Mid-reorg now, suggests maybe in a few months"
+RPL-0492,ACC-10078,not now,0.95,"Defers this quarter, satisfied with free plan now"
+RPL-0493,ACC-10580,wrong person,0.96,"Not right person, IT lead handles purchases"
+RPL-0494,ACC-10299,not now,0.95,"Defers this quarter, satisfied with free plan now"
+RPL-0495,ACC-10058,not interested,0.97,Declines paying and asks to stop emailing
+RPL-0496,ACC-10263,curious,0.92,"Compares Notion to Confluence, looking at both options"
+RPL-0497,ACC-10765,not interested,0.96,University class requests student discount for Plus
+RPL-0498,ACC-10445,out of office,0.9,Unmonitored mailbox notice directing urgent matters elsewhere
+RPL-0499,ACC-10629,curious,0.92,"Compares Notion to Confluence, looking at both options"
+RPL-0500,ACC-10447,curious,0.88,Asks exploratory question about EU data residency setup
+RPL-0501,ACC-10896,out of office,0.98,States out of office with limited email access until return
+RPL-0502,ACC-10342,not now,0.95,Says might look later but not a priority right now
+RPL-0503,ACC-10654,wrong person,0.98,Says not right person and IT lead handles purchases
+RPL-0504,ACC-10166,curious,0.92,Asks exploratory question about importing Confluence spaces preserving history
+RPL-0505,ACC-10664,not interested,0.99,Single word unsubscribe request indicating no interest
+RPL-0506,ACC-10607,not now,0.95,Asks to keep posted and revisit after planning cycle
+RPL-0507,ACC-10903,curious,0.93,Asks exploratory question about EU data residency setup
+RPL-0508,ACC-10672,curious,0.9,Asks whether Business includes SAML SSO and audit logs
+RPL-0509,ACC-10059,curious,0.9,Asks whether Business includes SAML SSO and audit logs
+RPL-0510,ACC-10430,curious,0.93,Asks exploratory question about EU data residency setup
+RPL-0511,ACC-10557,curious,0.9,Asks if Notion syncs with Jira and Slack to decide
+RPL-0512,ACC-10798,not interested,0.97,States already signed with Confluence for whole company
+RPL-0513,ACC-10546,wrong person,0.96,Forwarding to head of engineering who owns tooling decisions
+RPL-0514,ACC-10010,not interested,0.97,States consolidating on Microsoft Loop and no follow up needed
+RPL-0515,ACC-11075,not now,0.95,Asks to keep posted and revisit after planning cycle
+RPL-0516,ACC-10584,not interested,0.97,States consolidating on Microsoft Loop and no follow up needed
+RPL-0517,ACC-10681,wrong person,0.95,Intern cannot make call and directs to office manager
+RPL-0518,ACC-11181,ready to talk,0.88,Asks volume discount above 59 seats while comparing quotes
+RPL-0519,ACC-10902,not interested,0.99,Single word unsubscribe request indicating no interest
+RPL-0520,ACC-10583,wrong person,0.95,Intern cannot make call and directs to office manager
+RPL-0521,ACC-10283,out of office,0.95,Mailbox not monitored; directs urgent matters to front desk
+RPL-0522,ACC-10641,wrong person,0.97,Says wrong person; procurement decides for more than 132 users
+RPL-0523,ACC-11119,out of office,0.94,Travelling this week and will reply when able
+RPL-0524,ACC-10430,not now,0.93,Might look later but not a priority right now
+RPL-0525,ACC-11111,curious,0.92,Asks about data residency setup for EU customers
+RPL-0526,ACC-10756,not interested,0.98,Asks to be removed from the mailing list
+RPL-0527,ACC-10283,wrong person,0.93,Uses it for own notes; refers to ops manager
+RPL-0528,ACC-10584,not interested,0.98,"Explicitly says not interested, thanks"
+RPL-0529,ACC-10164,curious,0.9,Asks whether Business includes SAML SSO and audit logs
+RPL-0530,ACC-10318,not now,0.94,Loves product but happy on free plan for moment
+RPL-0531,ACC-10060,wrong person,0.96,Forwarding to head of engineering who owns tooling decisions
+RPL-0532,ACC-10749,out of office,0.97,Out of office with limited email access until back
+RPL-0533,ACC-10479,wrong person,0.93,Uses it for own notes; refers to ops manager
+RPL-0534,ACC-10822,not now,0.95,Not this quarter; free plan works for now
+RPL-0535,ACC-10486,not now,0.95,Not this quarter; free plan works for now
+RPL-0536,ACC-10782,not interested,0.98,Asks to be removed from the mailing list
+RPL-0537,ACC-11130,not now,0.93,Might look later but not a priority right now
+RPL-0538,ACC-10076,not interested,0.96,Does not plan to pay and asks to stop emailing
+RPL-0539,ACC-10362,out of office,0.94,Travelling this week and will reply when able
+RPL-0540,ACC-10349,not now,0.92,Keep posted; could revisit after planning cycle
+RPL-0541,ACC-10444,not now,0.92,"Loves product but happy on free plan for the moment, deferring upgrade."
+RPL-0542,ACC-10165,not interested,0.95,"Consolidating on Microsoft Loop, so no need to follow up."
+RPL-0543,ACC-10419,not interested,0.96,"Just signed with Confluence for whole company, already set."
+RPL-0544,ACC-10495,ready to talk,0.88,Asks volume discount above 66 seats while comparing quotes.
+RPL-0545,ACC-10258,not interested,0.96,"Just signed with Confluence for whole company, already set."
+RPL-0546,ACC-11002,curious,0.86,Asks exploratory question about importing Confluence spaces preserving history.
+RPL-0547,ACC-10992,not now,0.9,"Interested but wants revisit after planning cycle, keep posted."
+RPL-0548,ACC-10047,curious,0.85,Asks how permissions work across teamspaces for security review.
+RPL-0549,ACC-10722,not now,0.95,"Budgets frozen until next year, asks check back in Q1."
+RPL-0550,ACC-10737,not interested,0.98,"Simply says unsubscribe, requesting removal from outreach."
+RPL-0551,ACC-10270,not now,0.9,"Might look later, just not a priority right now."
+RPL-0552,ACC-10549,curious,0.86,Asks exploratory question whether Business includes SAML SSO and audit logs.
+RPL-0553,ACC-10126,curious,0.9,"Trialling tools for 18-person team, asks what makes Notion better."
+RPL-0554,ACC-10194,curious,0.9,"Compares Notion to Confluence for engineering docs, looking at both."
+RPL-0555,ACC-11164,out of office,0.9,"Mailbox not monitored, directs urgent matters to front desk."
+RPL-0556,ACC-11185,curious,0.86,Asks exploratory question whether Business includes SAML SSO and audit logs.
+RPL-0557,ACC-10396,wrong person,0.95,Forwarding to head of engineering who owns tooling decisions.
+RPL-0558,ACC-10119,wrong person,0.9,"Intern cannot make call, directs to office manager instead."
+RPL-0559,ACC-10525,ready to talk,0.88,Asks volume discount above 84 seats while comparing quotes.
+RPL-0560,ACC-10040,curious,0.9,"Compares Notion to Confluence for engineering docs, looking at both."
+RPL-0561,ACC-11118,not interested,0.98,Explicitly asks to be removed from mailing list
+RPL-0562,ACC-10380,curious,0.9,Asks exploratory question about importing Confluence spaces preserving history
+RPL-0563,ACC-10225,not now,0.92,"Interested but defers due to mid-reorg, suggests revisiting in months"
+RPL-0564,ACC-11001,not interested,0.98,Declines paying for docs tool and asks to stop emailing
+RPL-0565,ACC-10293,wrong person,0.94,Says personal use only and directs to ops manager decision-maker
+RPL-0566,ACC-10101,curious,0.93,Compares Notion versus Confluence while evaluating both alternatives
+RPL-0567,ACC-11038,not interested,0.98,Declines paying for docs tool and asks to stop emailing
+RPL-0568,ACC-10469,wrong person,0.97,States not right person and IT lead handles purchases
+RPL-0569,ACC-10930,curious,0.88,Asks exploratory question about how teamspace permissions work
+RPL-0570,ACC-10943,not now,0.9,"Defers interest until after planning cycle, asks to keep posted"
+RPL-0571,ACC-10349,not interested,0.97,Requests unsubscribe with no buying interest expressed
+RPL-0572,ACC-11061,curious,0.9,Asks exploratory question about importing Confluence spaces preserving history
+RPL-0573,ACC-10706,not now,0.95,Defers this quarter because free plan works for now
+RPL-0574,ACC-10995,wrong person,0.95,Intern cannot decide and refers to office manager
+RPL-0575,ACC-10229,out of office,0.98,Automated absence notice stating limited email access while away
+RPL-0576,ACC-10867,curious,0.87,Asks exploratory sync question with Jira and Slack
+RPL-0577,ACC-10786,curious,0.9,Asks exploratory question about Business versus Enterprise features
+RPL-0578,ACC-10841,curious,0.9,Asks exploratory question about Business versus Enterprise features
+RPL-0579,ACC-11172,wrong person,0.95,Intern cannot decide and refers to office manager
+RPL-0580,ACC-10843,wrong person,0.97,Wrong person; procurement decides for more than 64 users
+RPL-0581,ACC-10905,not interested,0.95,"Already consolidating on Microsoft Loop, explicitly says no need to follow up."
+RPL-0582,ACC-10115,wrong person,0.95,"Forwarding to head of engineering who owns tooling decisions, not the sender."
+RPL-0583,ACC-10745,not interested,0.98,"Declines to pay and asks to stop emailing, clear rejection."
+RPL-0584,ACC-10042,curious,0.9,Asks whether Business includes SAML SSO and audit logs or Enterprise only.
+RPL-0585,ACC-10047,out of office,0.9,"Mailbox not monitored, directs urgent matters to front desk, no buying intent."
+RPL-0586,ACC-10044,ready to talk,0.95,Finance lead needs a quote for 32 seats before month end.
+RPL-0587,ACC-10604,wrong person,0.9,Sender only uses for own notes and refers to ops manager.
+RPL-0588,ACC-11036,not now,0.9,Might look later but explicitly not a priority right now.
+RPL-0589,ACC-11067,wrong person,0.98,Wrong person; procurement decides anything with more than 19 users.
+RPL-0590,ACC-10584,wrong person,0.95,Not right person; IT lead handles software purchases.
+RPL-0591,ACC-10961,not now,0.9,"Interested in revisiting after planning cycle, asks to keep posted."
+RPL-0592,ACC-10574,not now,0.9,Loves product but happy on free plan for the moment.
+RPL-0593,ACC-10160,curious,0.9,Asks exploratory question about data residency setup for EU customers.
+RPL-0594,ACC-10578,curious,0.9,Asks how to import Confluence spaces without losing page history.
+RPL-0595,ACC-10039,not interested,0.98,"Declines to pay and asks to stop emailing, clear rejection."
+RPL-0596,ACC-11105,wrong person,0.98,Wrong person; procurement decides anything with more than 72 users.
+RPL-0597,ACC-10118,ready to talk,0.85,"Asks volume discount above 112 seats while comparing quotes, requesting pricing."
+RPL-0598,ACC-10493,not now,0.9,Might look later but explicitly not a priority right now.
+RPL-0599,ACC-10964,not now,0.95,"Not this quarter; free plan works for now, deferring purchase."
+RPL-0600,ACC-10802,not now,0.9,Might look later but explicitly not a priority right now.
+RPL-0601,ACC-10146,not interested,0.98,"Reply says only 'Unsubscribe,' requesting removal from list."
+RPL-0602,ACC-10640,not now,0.95,"Interested in theory but mid-reorg, suggests maybe in a few months."
+RPL-0603,ACC-10420,not now,0.92,Loves product but happy on free plan for the moment.
+RPL-0604,ACC-10937,ready to talk,0.98,"Ready to move team, asks Enterprise cost for 100 users and contract."
+RPL-0605,ACC-10030,curious,0.9,Asks exploratory question about data residency setup for EU customers.
+RPL-0606,ACC-11195,ready to talk,0.72,Asks volume discount above 116 seats while comparing quote to Confluence's.
+RPL-0607,ACC-10064,wrong person,0.97,Wrong person; procurement decides anything with more than 32 users.
+RPL-0608,ACC-10259,curious,0.9,Asks exploratory question about data residency setup for EU customers.
+RPL-0609,ACC-11123,curious,0.9,Asks exploratory question about data residency setup for EU customers.
+RPL-0610,ACC-11027,ready to talk,0.94,"Has 14 people already, asks process to upgrade everyone and get SSO."
+RPL-0611,ACC-11155,wrong person,0.93,"Intern cannot make call, refers to office manager instead."
+RPL-0612,ACC-10657,wrong person,0.92,"Only uses for own notes, refers to ops manager for decision."
+RPL-0613,ACC-10771,out of office,0.96,"On leave until the 2nd and will respond then, no buying intent."
+RPL-0614,ACC-11111,not interested,0.98,Explicitly asks to be removed from this list.
+RPL-0615,ACC-10261,curious,0.88,Asks how permissions work across teamspaces for security review.
+RPL-0616,ACC-10392,not interested,0.98,"Explicitly says not interested, thanks."
+RPL-0617,ACC-10207,not interested,0.95,"Consolidating on Microsoft Loop, says no need to follow up."
+RPL-0618,ACC-10834,out of office,0.97,"Out of office with limited email access, will reply when back."
+RPL-0619,ACC-10104,not now,0.94,Not this quarter; free plan works for us for now.
+RPL-0620,ACC-11113,not interested,0.97,"Just signed with Confluence for whole company, so all set."
+RPL-0621,ACC-10793,not now,0.9,"Mid-reorg now, suggests revisiting in a few months"
+RPL-0622,ACC-10965,out of office,0.95,Out of office with limited email access until return
+RPL-0623,ACC-10847,curious,0.9,Asks whether Business includes SAML SSO and audit logs
+RPL-0624,ACC-10156,ready to talk,0.97,Requests pricing for about 39 seats on Business annual billing
+RPL-0625,ACC-10177,not interested,0.95,Already signed with Confluence for whole company
+RPL-0626,ACC-10688,not interested,0.95,"Explicitly says not interested, thanks"
+RPL-0627,ACC-10127,ready to talk,0.9,Has 55 people and asks process to upgrade everyone with SSO
+RPL-0628,ACC-10583,not now,0.92,Not this quarter; free plan works for now
+RPL-0629,ACC-10652,not interested,0.97,Does not plan to pay and asks to stop emailing
+RPL-0630,ACC-11032,not interested,0.95,Already signed with Confluence for whole company
+RPL-0631,ACC-10056,not now,0.9,Loves product but happy on free plan for moment
+RPL-0632,ACC-10151,not interested,0.95,Already signed with Confluence for whole company
+RPL-0633,ACC-10429,out of office,0.95,Out of office with limited email access until return
+RPL-0634,ACC-10764,not interested,0.95,"Explicitly says not interested, thanks"
+RPL-0635,ACC-10523,not now,0.93,"Budgets frozen until next year, asks check back in Q1"
+RPL-0636,ACC-10488,not interested,0.95,Already signed with Confluence for whole company
+RPL-0637,ACC-10071,curious,0.9,Asks if Notion syncs with Jira and Slack to decide
+RPL-0638,ACC-10408,wrong person,0.97,Wrong person; procurement decides for more than 103 users
+RPL-0639,ACC-10476,not now,0.93,"Budgets frozen until next year, asks check back in Q1"
+RPL-0640,ACC-10012,ready to talk,0.9,Has 80 people and asks process to upgrade everyone with SSO
+RPL-0641,ACC-10260,not now,0.95,Budgets frozen until next year; asks to check back in Q1
+RPL-0642,ACC-10930,not now,0.9,Loves product but happy on free plan for the moment
+RPL-0643,ACC-11115,not now,0.95,Interested in theory but mid-reorg; suggests maybe in a few months
+RPL-0644,ACC-10261,not now,0.9,Might look later but not a priority right now
+RPL-0645,ACC-10550,not interested,0.98,Does not plan to pay and asks to stop emailing
+RPL-0646,ACC-10754,not now,0.9,Loves product but happy on free plan for the moment
+RPL-0647,ACC-10841,not interested,0.98,Simply replies unsubscribe with no buying interest shown
+RPL-0648,ACC-10104,not now,0.95,Budgets frozen until next year; asks to check back in Q1
+RPL-0649,ACC-10139,not now,0.95,Not this quarter; free plan works for now
+RPL-0650,ACC-10215,curious,0.9,Asks whether Business includes SAML SSO and audit logs
+RPL-0651,ACC-10117,curious,0.9,Asks if Notion syncs with Jira and Slack to decide
+RPL-0652,ACC-10973,out of office,0.95,Travelling this week and will reply when able
+RPL-0653,ACC-10684,curious,0.95,Compares Notion to Confluence and says looking at both
+RPL-0654,ACC-10287,curious,0.95,Trialling tools for 40-person team; asks what makes Notion better
+RPL-0655,ACC-10987,curious,0.95,Trialling tools for 97-person team; asks what makes Notion better
+RPL-0656,ACC-10287,not interested,0.98,University student asks for student discount for class Plus access
+RPL-0657,ACC-10381,not interested,0.98,Simply replies unsubscribe with no buying interest shown
+RPL-0658,ACC-11076,curious,0.95,Compares Notion to Confluence and says looking at both
+RPL-0659,ACC-10235,out of office,0.95,Travelling this week and will reply when able
+RPL-0660,ACC-10193,not interested,0.98,Just signed with Confluence company-wide and says all set
+RPL-0661,ACC-10637,curious,0.95,Asks whether Business includes SAML SSO and audit logs.
+RPL-0662,ACC-10690,not interested,0.98,Declines paying and asks to stop emailing.
+RPL-0663,ACC-10501,not now,0.95,Happy on free plan for the moment despite liking product.
+RPL-0664,ACC-10822,not interested,0.97,"Already consolidating on Microsoft Loop, no follow up needed."
+RPL-0665,ACC-11042,curious,0.95,Compares Notion to Confluence while looking at both.
+RPL-0666,ACC-11130,ready to talk,0.98,Requests pricing for about 51 seats on Business annual billing.
+RPL-0667,ACC-10510,curious,0.9,Asks how to import Confluence spaces preserving page history.
+RPL-0668,ACC-11140,not now,0.92,Defers revisit until after planning cycle.
+RPL-0669,ACC-10262,wrong person,0.98,Says procurement decides for more than 100 users.
+RPL-0670,ACC-10695,curious,0.9,Asks about Jira and Slack sync to decide.
+RPL-0671,ACC-10249,curious,0.95,Asks whether Business includes SAML SSO and audit logs.
+RPL-0672,ACC-10883,curious,0.92,Asks about data residency setup for EU customers.
+RPL-0673,ACC-10753,wrong person,0.96,Forwards to head of engineering who owns tooling decisions.
+RPL-0674,ACC-11078,ready to talk,0.95,Finance lead needs quote for 108 seats before month end.
+RPL-0675,ACC-10553,curious,0.9,Asks to show how permissions work across teamspaces.
+RPL-0676,ACC-10049,curious,0.9,Asks to show how permissions work across teamspaces.
+RPL-0677,ACC-10649,curious,0.92,Asks about data residency setup for EU customers.
+RPL-0678,ACC-11126,ready to talk,0.9,Asks process to upgrade 80 people and get SSO.
+RPL-0679,ACC-10928,wrong person,0.98,"Says IT lead handles software purchases, not right person."
+RPL-0680,ACC-10582,curious,0.95,"Trialling a few tools for 8-person team, asks about wikis."
+RPL-0681,ACC-10209,not now,0.95,"Free plan works for now, not this quarter"
+RPL-0682,ACC-10760,wrong person,0.95,Forwarding to head of engineering who owns tooling decisions
+RPL-0683,ACC-10025,not now,0.9,Loves product but happy on free for the moment
+RPL-0684,ACC-11107,wrong person,0.9,"Only uses for own notes, talk to ops manager"
+RPL-0685,ACC-10168,ready to talk,0.95,Finance lead needs quote for 41 seats before month end
+RPL-0686,ACC-11028,wrong person,0.95,Forwarding to head of engineering who owns tooling decisions
+RPL-0687,ACC-10483,not now,0.95,"Budgets frozen until next year, check back in Q1"
+RPL-0688,ACC-10335,not interested,0.95,Just signed with Confluence for whole company
+RPL-0689,ACC-10943,wrong person,0.95,"Not right person, IT lead handles software purchases"
+RPL-0690,ACC-10677,not now,0.9,"Mid-reorg now, maybe in a few months"
+RPL-0691,ACC-10023,curious,0.9,Asks how to import Confluence spaces preserving page history
+RPL-0692,ACC-10650,curious,0.9,Asks how to import Confluence spaces preserving page history
+RPL-0693,ACC-10103,out of office,0.95,"On leave until the 2nd, will respond then"
+RPL-0694,ACC-10143,out of office,0.9,"Travelling this week, will get back soon"
+RPL-0695,ACC-10797,curious,0.9,Asks how permissions work across teamspaces for security
+RPL-0696,ACC-10925,not now,0.9,"Revisit after planning cycle, keep posted"
+RPL-0697,ACC-10034,wrong person,0.9,"Intern cannot make call, try office manager"
+RPL-0698,ACC-10139,out of office,0.95,"On leave until the 2nd, will respond then"
+RPL-0699,ACC-10789,not now,0.9,"Might look later, not priority right now"
+RPL-0700,ACC-10086,wrong person,0.95,Procurement decides anything with more than 8 users
+RPL-0701,ACC-10760,not now,0.92,"Defers revisit until after planning cycle, showing interest but timing later."
+RPL-0702,ACC-10090,not now,0.93,"Mid-reorg now, suggests maybe in a few months, deferring interest."
+RPL-0703,ACC-11184,wrong person,0.97,"States not right person, IT lead handles software purchases."
+RPL-0704,ACC-10243,curious,0.94,"Compares Notion to Confluence, looking at both without purchase step."
+RPL-0705,ACC-10875,out of office,0.9,"Mailbox not monitored, directs urgent matters to front desk, no buying intent."
+RPL-0706,ACC-11118,ready to talk,0.95,"Has 23 people already, asks process to upgrade everyone and get SSO."
+RPL-0707,ACC-10203,curious,0.9,Asks exploratory question about data residency setup for EU customers.
+RPL-0708,ACC-10732,wrong person,0.97,"States not right person, IT lead handles software purchases."
+RPL-0709,ACC-10710,not interested,0.95,"Consolidating on Microsoft Loop, says no need to follow up."
+RPL-0710,ACC-10884,curious,0.93,"Trialling few tools for 73-person team, asks what makes Notion better."
+RPL-0711,ACC-11007,wrong person,0.92,"Uses for own notes, directs to ops manager who owns decision."
+RPL-0712,ACC-10597,curious,0.88,Asks whether Business includes SAML SSO and audit logs or Enterprise only.
+RPL-0713,ACC-10942,curious,0.9,Asks how permissions work across teamspaces for security review.
+RPL-0714,ACC-10636,not now,0.94,"Budgets frozen until next year, asks check back in Q1."
+RPL-0715,ACC-10984,not now,0.93,"Not this quarter, free plan works for now, deferring purchase."
+RPL-0716,ACC-10047,curious,0.9,Asks how permissions work across teamspaces for security review.
+RPL-0717,ACC-10487,curious,0.9,Asks exploratory question about data residency setup for EU customers.
+RPL-0718,ACC-11073,curious,0.88,Asks exploratory question about data residency setup for EU customers.
+RPL-0719,ACC-11027,out of office,0.96,"On leave until the 2nd, will respond then, absence notice."
+RPL-0720,ACC-10692,not interested,0.97,"Single word unsubscribe request, declining further contact."
+RPL-0721,ACC-10235,out of office,0.96,Automated absence notice saying on leave until the 2nd
+RPL-0722,ACC-10618,not now,0.9,"Says might look later, not a priority right now"
+RPL-0723,ACC-10072,not now,0.92,"Interested but mid-reorg, maybe in a few months"
+RPL-0724,ACC-10943,curious,0.86,Asks exploratory question how permissions work across teamspaces
+RPL-0725,ACC-10007,not now,0.95,"Not this quarter, free plan works for now"
+RPL-0726,ACC-10750,wrong person,0.95,Forwarding to head of engineering who owns tooling decisions
+RPL-0727,ACC-10216,not interested,0.98,Explicitly asks to be removed from list
+RPL-0728,ACC-10593,curious,0.9,Asks whether Business includes SAML SSO and audit logs
+RPL-0729,ACC-11180,not now,0.9,"Says might look later, not a priority right now"
+RPL-0730,ACC-10695,not interested,0.97,Declines paying for docs tool and asks stop emailing
+RPL-0731,ACC-10932,not interested,0.95,"Already consolidating on Microsoft Loop, no follow up needed"
+RPL-0732,ACC-10898,not now,0.92,"Interested but mid-reorg, maybe in a few months"
+RPL-0733,ACC-10155,not interested,0.98,Single word unsubscribe request indicating decline
+RPL-0734,ACC-10443,not now,0.95,"Budgets frozen until next year, check back in Q1"
+RPL-0735,ACC-10500,not now,0.92,"Interested but mid-reorg, maybe in a few months"
+RPL-0736,ACC-10370,curious,0.86,Asks exploratory question how permissions work across teamspaces
+RPL-0737,ACC-10845,curious,0.92,"Compares Notion to Confluence, looking at both alternatives"
+RPL-0738,ACC-11075,wrong person,0.97,"Not right person, IT lead handles software purchases"
+RPL-0739,ACC-11127,ready to talk,0.88,Asks volume discount above 114 seats comparing quote
+RPL-0740,ACC-10195,ready to talk,0.95,"112 people already, asks process to upgrade everyone"
+RPL-0741,ACC-10915,ready to talk,0.95,"Asks process to upgrade 26 people and get SSO, a purchase step."
+RPL-0742,ACC-10836,ready to talk,0.98,Requests order form for Business for roughly 30 seats starting next month.
+RPL-0743,ACC-10733,not now,0.95,"Interest deferred because budgets frozen until next year, check back Q1."
+RPL-0744,ACC-10680,not now,0.9,"Might look later but not a priority right now, deferring interest."
+RPL-0745,ACC-11171,ready to talk,0.92,"Finance lead needs quote for 109 seats before month end, requesting buying contact."
+RPL-0746,ACC-10108,wrong person,0.95,"Forwarding to head of engineering who owns tooling decisions, passing decision."
+RPL-0747,ACC-10431,not now,0.92,"Not this quarter, free plan works for now, deferring interest."
+RPL-0748,ACC-10208,not now,0.92,"Not this quarter, free plan works for now, deferring interest."
+RPL-0749,ACC-10092,not now,0.95,"Interest deferred because budgets frozen until next year, check back Q1."
+RPL-0750,ACC-10592,not interested,0.98,"Single word unsubscribe request, declining further contact."
+RPL-0751,ACC-10177,not interested,0.98,"Asks to be removed from list, declining further contact."
+RPL-0752,ACC-10482,not now,0.9,"Keep posted, could revisit after planning cycle, deferring interest."
+RPL-0753,ACC-11034,wrong person,0.92,"Personal notes only, directs to ops manager who owns decision."
+RPL-0754,ACC-10462,not now,0.92,Loves product but happy on free plan for the moment.
+RPL-0755,ACC-10880,not now,0.93,"Good timing in theory but mid-reorg, maybe in a few months."
+RPL-0756,ACC-10970,wrong person,0.95,"Intern cannot make call, directs to office manager instead."
+RPL-0757,ACC-10334,not now,0.9,"Keep posted, could revisit after planning cycle, deferring interest."
+RPL-0758,ACC-10067,not interested,0.95,"Consolidating on Microsoft Loop, already chosen alternative, no follow up needed."
+RPL-0759,ACC-10291,not interested,0.99,"Explicitly says not interested, declining offer."
+RPL-0760,ACC-11169,curious,0.88,Asks exploratory question how permissions work across teamspaces for security review.
+RPL-0761,ACC-10936,wrong person,0.95,Intern cannot decide and directs to office manager who owns decision
+RPL-0762,ACC-10324,not now,0.95,Defers this quarter because free plan works for now
+RPL-0763,ACC-10349,wrong person,0.95,Intern cannot decide and directs to office manager who owns decision
+RPL-0764,ACC-10844,curious,0.9,Asks exploratory sync question with Jira and Slack deciding factor
+RPL-0765,ACC-10559,curious,0.92,Trialling alternatives for 13-person team and asking comparative wiki question
+RPL-0766,ACC-10141,not now,0.9,Shows possible later interest but says not priority right now
+RPL-0767,ACC-10773,not now,0.95,Defers this quarter because free plan works for now
+RPL-0768,ACC-10044,not interested,0.95,K12 school student requests free Plus for club of about 57 people
+RPL-0769,ACC-10797,ready to talk,0.97,Requests pricing for about 55 seats on Business annual billing
+RPL-0770,ACC-10267,out of office,0.92,"Travelling this week and will reply later, absence notice only"
+RPL-0771,ACC-10381,ready to talk,0.97,Requests pricing for about 128 seats on Business annual billing
+RPL-0772,ACC-10265,ready to talk,0.93,Asks volume discount above 135 seats while comparing quotes
+RPL-0773,ACC-11045,not now,0.92,Loves product but happy on free plan for the moment
+RPL-0774,ACC-10451,not interested,0.97,Explicitly asks to be removed from this list
+RPL-0775,ACC-10278,wrong person,0.96,Not right person; IT lead handles software purchases
+RPL-0776,ACC-10331,wrong person,0.95,Intern cannot decide and directs to office manager who owns decision
+RPL-0777,ACC-10635,curious,0.9,Asks exploratory question about EU data residency setup
+RPL-0778,ACC-11179,curious,0.88,Asks exploratory question about importing Confluence spaces preserving history
+RPL-0779,ACC-10846,not interested,0.97,Declines paying for docs tool and asks to stop emailing
+RPL-0780,ACC-10975,not interested,0.93,University student asks Education pricing per student for study group
+RPL-0781,ACC-10776,not now,0.9,"Defers revisit until after planning cycle, asks to keep posted"
+RPL-0782,ACC-10722,not now,0.9,Loves product but happy on free plan for moment
+RPL-0783,ACC-10472,curious,0.85,Asks exploratory question how permissions work across teamspaces
+RPL-0784,ACC-10355,not interested,0.95,"Already consolidating on Microsoft Loop, no follow up needed"
+RPL-0785,ACC-10780,not interested,0.98,Declines paying for docs tool and asks stop emailing
+RPL-0786,ACC-10809,not now,0.9,"Defers revisit until after planning cycle, asks to keep posted"
+RPL-0787,ACC-11100,wrong person,0.9,"Uses for own notes, directs to ops manager decision maker"
+RPL-0788,ACC-10638,not now,0.9,Might look later but not priority right now
+RPL-0789,ACC-11046,wrong person,0.95,"Intern cannot make call, directs to office manager"
+RPL-0790,ACC-11123,wrong person,0.95,Forwarding to head of engineering who owns tooling decisions
+RPL-0791,ACC-10126,wrong person,0.9,"Uses for own notes, directs to ops manager decision maker"
+RPL-0792,ACC-10712,not interested,0.98,University student requests student discount for class Plus access
+RPL-0793,ACC-11009,curious,0.9,Asks whether Business includes SAML SSO and audit logs
+RPL-0794,ACC-10642,not now,0.95,"Not this quarter, free plan works for now"
+RPL-0795,ACC-11013,curious,0.9,"Trialling alternatives for 91-person team, asks what makes Notion better"
+RPL-0796,ACC-10499,wrong person,0.95,"Intern cannot make call, directs to office manager"
+RPL-0797,ACC-10016,not interested,0.98,"Simply says unsubscribe, requesting removal from emails"
+RPL-0798,ACC-11076,not now,0.95,"Interested but budgets frozen until next year, check back Q1"
+RPL-0799,ACC-10166,not now,0.95,"Interested but budgets frozen until next year, check back Q1"
+RPL-0800,ACC-11026,out of office,0.95,"On leave until the 2nd, will respond then, absence notice"
+RPL-0801,ACC-10229,wrong person,0.95,Forwarding to head of engineering who owns tooling decisions
+RPL-0802,ACC-10492,out of office,0.98,Out of office with limited email access until return
+RPL-0803,ACC-10343,out of office,0.98,Out of office with limited email access until return
+RPL-0804,ACC-11162,ready to talk,0.95,Asks upgrade process for 106 people and SSO
+RPL-0805,ACC-11028,not interested,0.98,"Says unsubscribe, declining further contact"
+RPL-0806,ACC-11124,not now,0.9,Loves product but happy on free plan for moment
+RPL-0807,ACC-11109,wrong person,0.95,Forwarding to head of engineering who owns tooling decisions
+RPL-0808,ACC-11094,not now,0.9,Loves product but happy on free plan for moment
+RPL-0809,ACC-10904,not now,0.9,Loves product but happy on free plan for moment
+RPL-0810,ACC-11092,not interested,0.98,"Explicitly says not interested, thanks"
+RPL-0811,ACC-11031,ready to talk,0.97,Requests order form for roughly 140 seats starting next month
+RPL-0812,ACC-10094,curious,0.9,Asks exploratory question about EU data residency setup
+RPL-0813,ACC-11034,wrong person,0.95,Forwarding to head of engineering who owns tooling decisions
+RPL-0814,ACC-10294,not now,0.92,"Mid-reorg now, maybe revisit in a few months"
+RPL-0815,ACC-10277,not now,0.9,"Might look later, not a priority right now"
+RPL-0816,ACC-10801,ready to talk,0.95,Asks upgrade process for 34 people and SSO
+RPL-0817,ACC-10164,curious,0.92,"Comparing Notion to Confluence, looking at both alternatives"
+RPL-0818,ACC-11195,not now,0.93,"Not this quarter, free plan works for now"
+RPL-0819,ACC-11114,curious,0.88,Asks if Notion syncs with Jira and Slack
+RPL-0820,ACC-10334,not interested,0.95,University study group asks Education plan pricing per student
+RPL-0821,ACC-10343,out of office,0.98,Automated absence notice says limited email access until return.
+RPL-0822,ACC-10696,ready to talk,0.99,Asks Enterprise cost for 52 users and requests contract.
+RPL-0823,ACC-10352,not now,0.92,"Happy on free plan for moment, deferring purchase for now."
+RPL-0824,ACC-10020,not now,0.92,"Happy on free plan for moment, deferring purchase for now."
+RPL-0825,ACC-10646,not now,0.95,"Might look later but not priority right now, deferring interest."
+RPL-0826,ACC-10083,ready to talk,0.99,Requests order form for Business roughly 70 seats to start.
+RPL-0827,ACC-10163,curious,0.96,Trialling few tools for 121-person team and asks comparative wiki question.
+RPL-0828,ACC-10007,out of office,0.98,Automated absence notice says limited email access until return.
+RPL-0829,ACC-10158,curious,0.96,Trialling few tools for 54-person team and asks comparative wiki question.
+RPL-0830,ACC-10107,not interested,0.98,Declines paying for docs tool and asks to stop emailing.
+RPL-0831,ACC-10472,out of office,0.98,Automated absence notice says limited email access until return.
+RPL-0832,ACC-11135,not now,0.95,"Mid-reorg now, suggests maybe in a few months."
+RPL-0833,ACC-10579,curious,0.94,Asks exploratory question about EU data residency setup.
+RPL-0834,ACC-11015,not interested,0.99,Asks to be removed from mailing list.
+RPL-0835,ACC-10699,curious,0.95,Asks whether Business includes SAML SSO and audit logs.
+RPL-0836,ACC-10022,curious,0.96,Compares Notion to Confluence while looking at both.
+RPL-0837,ACC-10028,not interested,0.99,Asks to be removed from mailing list.
+RPL-0838,ACC-10733,wrong person,0.98,Says wrong person; procurement decides for more than 56 users.
+RPL-0839,ACC-10693,curious,0.96,Compares Notion to Confluence while looking at both.
+RPL-0840,ACC-10511,ready to talk,0.99,Requests order form for Business roughly 56 seats to start.
